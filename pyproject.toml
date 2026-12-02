@@ -1,0 +1,15 @@
+[project]
+name = "audioseal-playground"
+version = "0.1.0"
+description = "AudioSeal の電子透かしが日本語音声の加工にどこまで耐えるかを検証する"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "audioseal>=0.2.1",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "requests>=2.34.2",
+    "scipy>=1.18.1",
+    "soundfile>=0.14.0",
+    "torch>=2.15.0",
+]

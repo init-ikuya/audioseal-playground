@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+# 合成音声や加工後の音声は配布しない（VOICEVOX の音声は各自で生成する）
+data/
+results/*
+!results/attacks_summary.csv
+!results/resync_summary.csv
